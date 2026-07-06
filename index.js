@@ -2015,6 +2015,13 @@ export default {
             status: 503, headers: { 'Content-Type': 'application/json', ...corsHeaders(request) }
           });
         }
+        const today = new Date().toISOString().slice(0, 10);
+        const lock = await getR2(env, 'build-status', 'manual-trigger-lock.json');
+        if (lock && lock.date === today) {
+          return new Response(JSON.stringify({ error: 'Only one manual build trigger is allowed per UTC day', detail: `Last trigger: ${lock.edition || 'unknown'} at ${lock.triggered_at || 'unknown'}` }), {
+            status: 429, headers: { 'Content-Type': 'application/json', ...corsHeaders(request) }
+          });
+        }
         const ghRes = await fetch('https://api.github.com/repos/AcreetionOS-Code/acreetionos-code.github.io/actions/workflows/build-all.yml/dispatches', {
           method: 'POST',
           headers: {
@@ -2034,7 +2041,13 @@ export default {
             status: 502, headers: { 'Content-Type': 'application/json', ...corsHeaders(request) }
           });
         }
-        return new Response(JSON.stringify({ triggered: true, edition }), {
+        await putR2(env, 'build-status', 'manual-trigger-lock.json', {
+          date: today,
+          edition,
+          triggered_at: new Date().toISOString(),
+          run_url: `https://github.com/AcreetionOS-Code/acreetionos-code.github.io/actions/runs/${Date.now()}`
+        });
+        return new Response(JSON.stringify({ triggered: true, edition, date: today }), {
           headers: { 'Content-Type': 'application/json', ...corsHeaders(request) }
         });
       } catch (err) {

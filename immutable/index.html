@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>AcreetionOS Immutable (formerly <small>ArttulOS</small>) — The Immutable Container OS</title>
-<meta name="description" content="AcreetionOS Immutable is literally just AcreetionOS but immutable. Same Arch Linux base, same Cinnamon desktop — but with a read-only root filesystem, atomic updates, and container-native workloads."/>
+<title>AcreetionOS Immutable (formerly ArttulOS) — Immutable Edition</title>
+<meta name="description" content="AcreetionOS Immutable is an immutable spinoff of AcreetionOS with a read-only root filesystem, atomic updates, and container-native workloads."/>
 <style>
 :root{--g:#2ecc71;--gbg:#080b0a;--bg2:#0e1311;--bg3:#1a221e;--bd:#1e2a24;--fg:#eef2f0;--fg2:#8a9e94;--fg3:#5a6e64;--fm:'JetBrains Mono','Fira Code',monospace;--fs:'Space Grotesk','Inter',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -70,7 +70,7 @@ footer a{color:var(--g);text-decoration:none}
 </style>
 </head><body>
 
-<div class="bar"><span>◆</span> ACREETIONOS IMMUTABLE (formerly <small>ArttulOS</small>) — LITERALLY JUST ACREETIONOS BUT IMMUTABLE <span>◆</span> FOR PEOPLE WHO BREAK THINGS BUT STILL NEED TO GET STUFF DONE <span>◆</span></div>
+<div class="bar"><span>◆</span> ACREETIONOS IMMUTABLE (formerly <small>ArttulOS</small>) — IMMUTABLE SPINOFF OF ACREETIONOS <span>◆</span></div>
 
 <header>
 <div class="hc">
@@ -86,9 +86,9 @@ footer a{color:var(--g);text-decoration:none}
 <div class="page">
 
 <div class="hero">
-<div class="tag">For Students · For Tinkerers · For People Who Just Need It To Work</div>
+<div class="tag">Immutable · Atomic Updates · Container-Native</div>
 <h1><span>AcreetionOS Immutable</span></h1>
-<p>You know what happens: you try to install <em>one</em> package, next thing you know you're three hours deep in dependency hell and your essay is due tomorrow. AcreetionOS Immutable fixes that. It's <strong>AcreetionOS</strong> — same Arch base, same Cinnamon desktop, same everything — but with the root locked read-only. You literally cannot break it. Your schoolwork works. Your job works. Your bad ideas don't destroy your OS.</p>
+<p><strong>AcreetionOS Immutable</strong> is an immutable spinoff of AcreetionOS. Same Arch base, same Cinnamon desktop, but with a read-only root filesystem, atomic updates, and container-native workloads. You get the same familiar desktop with a base that stays locked down.</p>
 <div class="btns">
 <a href="https://discord.gg/VHqQkJASw7" class="btn btn-p">Join Discord</a>
 <a href="https://github.com/spivanatalie64/immutable" class="btn btn-s">Source Code</a>
@@ -97,11 +97,11 @@ footer a{color:var(--g);text-decoration:none}
 
 <div class="feature-box" id="downloads" style="border-left:3px solid var(--g)">
 <h2>⬇ Download AcreetionOS Immutable</h2>
-<p style="margin-bottom:1rem;color:var(--fg2);font-size:0.9rem">Pre-built ISO images are built automatically every 3 days. Choose your edition:</p>
+<p style="margin-bottom:1rem;color:var(--fg2);font-size:0.9rem">Pre-built ISO images are built automatically every 3 days.</p>
 <div id="iso-list" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem">
   <div style="background:var(--bg3);border:1px solid var(--bd);border-radius:10px;padding:1.25rem;text-align:center">
     <div style="font-family:var(--fm);font-size:0.7rem;color:var(--g);margin-bottom:0.5rem">CINNAMON EDITION</div>
-    <div style="font-size:0.85rem;color:var(--fg2);margin-bottom:1rem">The classic Cinnamon desktop — familiar, polished, immutable.</div>
+    <div style="font-size:0.85rem;color:var(--fg2);margin-bottom:1rem">Cinnamon edition with a read-only base.</div>
     <a href="/api/r2/get/immutable-cinnamon-latest.iso" class="btn btn-p" style="font-size:0.7rem" id="dl-cinnamon">Download Cinnamon</a>
     <div id="info-cinnamon" style="font-size:0.65rem;color:var(--fg3);margin-top:0.5rem"></div>
   </div>
@@ -214,10 +214,10 @@ cd immutable
 </div>
 <script>
 const AIDEN_ANSWERS={
-  'what is immutable|what is this|about|arttulos':"AcreetionOS Immutable is literally just AcreetionOS but immutable. Same Arch base, same Cinnamon desktop, same AUR — but with a read-only root filesystem and atomic updates. You can't break it. That's the whole thing~ uwu",
+  'what is immutable|what is this|about|arttulos':"AcreetionOS Immutable is an immutable spinoff of AcreetionOS. Same Arch base, same Cinnamon desktop, same AUR — but with a read-only root filesystem and atomic updates. You can't break it. That's the whole thing~ uwu",
   'immutable|read.only|readonly|can.t break|what does immutable mean':"It means /usr is read-only. You can't `rm -rf /` yourself into a corner. Apps live in containers. Updates are atomic A/B swaps. If it fails, it rolls back. You literally cannot break the system. It's AcreetionOS with training wheels that never come off~ 💚",
   'difference|how is.*different|what makes|why.*immutable':"It's just AcreetionOS with the root filesystem locked. Same Arch, same Cinnamon, same Pamac, same everything. The only difference: you can't modify the system directly. Apps go in containers. Updates are atomic. It's AcreetionOS for people who want to use their computer, not fight with it~",
-  'install|download|try|how to|get.*started':"Clone the repo from github.com/spivanatalie64/immutable and check BUILD_PROCESS.md. It's in active alpha — join the Discord at discord.acreonetionos.org for build support and updates~ 🛠️",
+  'install|download|try|how to|get.*started':"Clone the repo from github.com/spivanatalie64/immutable and check BUILD_PROCESS.md. It's in active alpha — join the Discord at discord.gg/VHqQkJASw7 for build support and updates~ 🛠️",
   'container|podman|docker|app':"AcreetionOS Immutable runs apps in containers via Podman (rootless by default). Docker works through a compatibility layer. Your system stays clean — all apps live in their own isolated worlds with their own dependencies~ 📦",
   'update|upgrade|atomic|rollback':"Updates are whole-image A/B swaps. Your current system is A. The update downloads to B. You reboot into B. If it fails or you don't like it, reboot back to A. No partial upgrades, no dependency hell, no broken systems~ ♻️",
   'aiden|who are you|uwu':"I'm AIDEN! I'm here to uwu and answer your questions about AcreetionOS Immutable, AcreetionOS, or really anything Linux-related. i believe in you and your operational security~ *gently pats your kernel* 💚",
