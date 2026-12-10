@@ -6,6 +6,9 @@ on:
   repository_dispatch:
     types: [trigger-scan]
 
+permissions:
+  contents: write
+
 jobs:
   scan:
     runs-on: ubuntu-latest
