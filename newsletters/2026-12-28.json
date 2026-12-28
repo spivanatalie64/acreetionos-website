@@ -1,0 +1,5 @@
+{
+  "subject": "Daily AcreetionOS Update -- December 28, 2026",
+  "date_display": "December 28, 2026",
+  "body": "Subject: Anacron backdoor discovered in Debian \u2014 go look at your cron stack\n\nA backdoor in anacron was reported this week on the LWN mailing list by Charlie Schaezlein, and if you run periodic jobs on a Linux box, that one deserves a few minutes of your attention. Anacron is the quiet package that fires off the jobs your machine missed while it was asleep \u2014 exactly the kind of thing nobody thinks to audit twice.\n\nDevelopment\nQuiet week for AcreetionOS proper, loud week for the ecosystem around us. Rust 1.101.0 landed on December 24, and Ruby shipped its customary Christmas release at 4.1. Friday's security roundup from Debian and Fedora covered c-ares, the kernel, helm3, opentofu, deluge and a pile of others \u2014 skim it if any of those are on your systems. Our own running history of changes is in the changelog at https://acreetionos.org/ch"
+}

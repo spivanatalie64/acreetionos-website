@@ -4,9 +4,17 @@
   <subtitle>Daily project updates from the AcreetionOS team — an independent, privacy-focused Arch Linux distribution.</subtitle>
   <link href="https://acreetionos.org/"/>
   <link rel="self" href="https://acreetionos.org/feed.xml"/>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>AcreetionOS Team</name><uri>https://acreetionos.org/about.html</uri></author>
   <id>tag:acreetionos.org,2026:feed</id>
+  <entry>
+    <title>Daily AcreetionOS Update -- December 28, 2026</title>
+    <link href="https://acreetionos.org/newsletter-archive/2026-12-28.html"/>
+    <id>tag:acreetionos.org,2026-12-28:newsletter</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <published>2026-12-28T00:00:00Z</published>
+    <summary>Subject: Anacron backdoor discovered in Debian — go look at your cron stack A backdoor in anacron was reported this week on the LWN mailing list by Charlie Schaezlein, and if you run periodic jobs on a Linux box, that one deserves a few minutes of your attention. Anacron is the quiet package that fi…</summary>
+  </entry>
   <entry>
     <title>Daily AcreetionOS Update -- December 26, 2026</title>
     <link href="https://acreetionos.org/newsletter-archive/2026-12-26.html"/>
@@ -1198,13 +1206,5 @@
     <updated>2026-07-27T00:00:00Z</updated>
     <published>2026-07-27T00:00:00Z</published>
     <summary>Our continuous integration pipeline has been further refined with the implementation of per-pipeline staging directories and relative symlinks for the latest.iso, significantly improving the efficiency and reliability of our ISO build process, and you can learn more about our latest developments on …</summary>
-  </entry>
-  <entry>
-    <title>AcreetionOS Update — July 26, 2026</title>
-    <link href="https://acreetionos.org/newsletter-archive/2026-07-26.html"/>
-    <id>tag:acreetionos.org,2026-07-26:newsletter</id>
-    <updated>2026-07-26T00:00:00Z</updated>
-    <published>2026-07-26T00:00:00Z</published>
-    <summary>The AcreetionOS continuous integration pipeline has seen another significant refinement with the implementation of relative symlinks for the latest.iso, allowing it to resolve correctly on the host web root, and this improvement is now live on our website at https://acreetionos.org/. This follows cl…</summary>
   </entry>
 </feed>
